@@ -1,0 +1,52 @@
+.image {
+    height: 80vh;
+    width: 100%;
+    background-size: cover;
+    filter: blur(4px) brightness(0.6);
+    overflow: hidden;
+    align-items: center;
+
+}
+
+.Btn {
+    margin: auto;
+    padding: 1.5rem;
+    border-radius: 1rem;
+}
+
+.image-text {
+
+    padding-bottom: 50px;
+    align-items: center;
+    color: white;
+}
+
+.footer-image {
+    height: 60px;
+    background-color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.footer-list {
+    list-style: none;
+}
+
+/* Login Page style start */
+
+.login-box {
+    width: 100%;
+    max-width: 420px;
+}
+
+.course-image {
+    height: 180px;
+    object-fit: contain;
+    border-radius: 1rem;
+}
+
+/* Course style */
+
+.p-text{
+    font-size: 1.1rem;
+}
